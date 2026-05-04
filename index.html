@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wedding Finance Kit — Template Pembukuan Fotografer Wedding</title>
+<!-- Meta Pixel Code -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1334158808618485');
+  fbq('track', 'PageView');
+</script>
+<noscript>
+  <img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1334158808618485&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Meta Pixel Code -->
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0F0D0A;
+    --paper: #F7F3ED;
+    --gold: #B8923A;
+    --gold-pale: #E8D9BC;
+    --gold-muted: #C9A96E;
+    --sage: #7A8C78;
+    --warm-white: #FDFAF6;
+    --charcoal: #2C2820;
+    --muted: #9A8E82;
+    --border: #E2D9CC;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--paper); color: var(--ink); font-family: 'Outfit', sans-serif; font-weight: 300; overflow-x: hidden; }
+  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 20px 48px; display: flex; justify-content: space-between; align-items: center; background: rgba(247,243,237,0.9); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
+  .nav-logo { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 600; color: var(--ink); }
+  .nav-logo span { color: var(--gold); }
+  .nav-cta { background: var(--ink); color: var(--paper); font-size: 13px; font-weight: 500; padding: 10px 22px; border-radius: 2px; text-decoration: none; letter-spacing: 0.04em; transition: background 0.25s; }
+  .nav-cta:hover { background: var(--gold); }
+  .hero { min-height: 100vh; padding: 140px 48px 80px; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; max-width: 1200px; margin: 0 auto; }
+  .eyebrow { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+  .eyebrow-line { width: 32px; height: 1px; background: var(--gold); }
+  .eyebrow-text { font-size: 11px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+  .hero-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(40px, 5vw, 60px); font-weight: 300; line-height: 1.1; margin-bottom: 20px; }
+  .hero-title em { font-style: italic; color: var(--gold); }
+  .hero-desc { font-size: 15px; line-height: 1.8; color: var(--muted); margin-bottom: 40px; max-width: 420px; }
+  .btn-primary { display: inline-flex; align-items: center; justify-content: center; background: var(--ink); color: var(--warm-white); font-size: 14px; font-weight: 500; padding: 16px 32px; border-radius: 3px; text-decoration: none; letter-spacing: 0.04em; transition: all 0.3s; font-family: 'Outfit', sans-serif; margin-bottom: 14px; }
+  .btn-primary:hover { background: var(--gold); transform: translateY(-2px); }
+  .price-row { display: flex; align-items: center; gap: 12px; }
+  .price-now { font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 600; }
+  .price-was { font-size: 13px; color: var(--muted); text-decoration: line-through; }
+  .price-badge { background: var(--gold-pale); color: var(--gold); font-size: 10px; font-weight: 600; padding: 3px 8px; border-radius: 2px; letter-spacing: 0.06em; }
+  /* DASHBOARD MOCKUP */
+  .dash-card { background: var(--warm-white); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; box-shadow: 0 24px 64px rgba(15,13,10,0.1); position: relative; }
+  .floating-tag { position: absolute; top: -14px; right: 20px; background: var(--gold); color: var(--warm-white); font-size: 11px; font-weight: 600; padding: 6px 16px; border-radius: 20px; z-index: 10; }
+  .dash-header { background: var(--ink); padding: 13px 20px; display: flex; align-items: center; gap: 8px; }
+  .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,0.15); margin-right: 4px; }
+  .dash-title-text { font-size: 10px; color: rgba(255,255,255,0.4); letter-spacing: 0.08em; }
+  .stats-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 1px; background: var(--border); border-bottom: 1px solid var(--border); }
+  .stat-box { background: var(--warm-white); padding: 16px 18px; }
+  .stat-lbl { font-size: 9px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); font-weight: 600; margin-bottom: 5px; }
+  .stat-val { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; color: var(--ink); }
+  .stat-val.gold { color: var(--gold); }
+  .stat-val.sage { color: var(--sage); }
+  .tbl-head { display: grid; grid-template-columns: 2fr 0.5fr 1fr 1fr; padding: 9px 18px; background: #EDE8E0; border-bottom: 1px solid var(--border); }
+  .th { font-size: 9px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); font-weight: 600; }
+  .tbl-row { display: grid; grid-template-columns: 2fr 0.5fr 1fr 1fr; padding: 10px 18px; border-bottom: 1px solid rgba(226,217,204,0.4); }
+  .tc { font-size: 11px; color: var(--charcoal); }
+  .tc.profit { color: var(--sage); font-weight: 500; }
+  .tc.pending { color: var(--gold-muted); font-weight: 500; }
+  .pill { font-size: 9px; font-weight: 600; padding: 2px 7px; border-radius: 8px; }
+  .pill-lunas { background: #E8F4ED; color: #3A7D55; }
+  .pill-dp { background: #FDF3E3; color: #A07030; }
+  .dash-footer { padding: 12px 18px; background: var(--ink); display: flex; justify-content: space-between; align-items: center; }
+  .df-label { font-size: 10px; color: rgba(255,255,255,0.35); letter-spacing: 0.06em; }
+  .df-val { font-family: 'Cormorant Garamond', serif; font-size: 18px; color: var(--gold-pale); font-weight: 600; }
+  /* SHEETS */
+  .sheets-section { padding: 100px 48px; max-width: 1200px; margin: 0 auto; }
+  .sec-header { text-align: center; margin-bottom: 60px; }
+  .sec-eyebrow { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px; }
+  .sec-eyebrow::before, .sec-eyebrow::after { content: ''; width: 24px; height: 1px; background: var(--gold); }
+  .sec-eyebrow span { font-size: 11px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); }
+  .sec-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(30px, 4vw, 46px); font-weight: 300; line-height: 1.2; margin-bottom: 12px; }
+  .sec-title em { font-style: italic; color: var(--gold); }
+  .sec-sub { font-size: 14px; color: var(--muted); line-height: 1.8; max-width: 460px; margin: 0 auto; }
+  .sheets-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 20px; }
+  .sheet-card { background: var(--warm-white); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; transition: transform 0.3s, box-shadow 0.3s; }
+  .sheet-card:hover { transform: translateY(-4px); box-shadow: 0 20px 48px rgba(15,13,10,0.1); }
+  .sc-header { padding: 18px 22px 14px; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 12px; }
+  .sc-icon { width: 38px; height: 38px; border-radius: 9px; display: flex; align-items: center; justify-content: center; font-size: 17px; flex-shrink: 0; }
+  .sc-name { font-size: 13px; font-weight: 600; color: var(--ink); margin-bottom: 2px; }
+  .sc-sub { font-size: 11px; color: var(--muted); }
+  .sc-body { padding: 16px 22px 18px; }
+  .sc-note { font-size: 10px; color: var(--muted); margin-top: 10px; }
+  /* tracker summary */
+  .trk-sum { display: grid; grid-template-columns: repeat(3,1fr); gap: 8px; margin-bottom: 12px; }
+  .trk-item { background: var(--paper); border: 1px solid var(--border); border-radius: 7px; padding: 10px 12px; }
+  .trk-lbl { font-size: 9px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 600; margin-bottom: 4px; }
+  .trk-val { font-family: 'Cormorant Garamond', serif; font-size: 18px; font-weight: 600; color: var(--ink); }
+  .trk-val.gold { color: var(--gold); } .trk-val.red { color: #C04040; }
+  .bar { background: var(--border); border-radius: 4px; height: 7px; overflow: hidden; margin-bottom: 6px; }
+  .bar-fill { height: 100%; border-radius: 4px; background: linear-gradient(90deg, var(--gold), var(--gold-muted)); }
+  .bar-labels { display: flex; justify-content: space-between; font-size: 10px; color: var(--muted); }
+  /* rekap chart */
+  .chart { display: flex; align-items: flex-end; gap: 5px; height: 70px; margin-bottom: 10px; }
+  .cb-wrap { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; height: 100%; justify-content: flex-end; }
+  .cb { width: 100%; border-radius: 2px 2px 0 0; }
+  .cm { font-size: 7px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+  /* dash preview */
+  .dp-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 8px; margin-bottom: 10px; }
+  .dp-item { background: var(--paper); border: 1px solid var(--border); border-radius: 7px; padding: 10px 12px; }
+  .dp-lbl { font-size: 9px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 600; margin-bottom: 3px; }
+  .dp-val { font-family: 'Cormorant Garamond', serif; font-size: 17px; font-weight: 600; color: var(--ink); }
+  .dp-val.gold { color: var(--gold); } .dp-val.sage { color: var(--sage); }
+  .best-month { background: var(--ink); border-radius: 7px; padding: 10px 14px; display: flex; justify-content: space-between; align-items: center; }
+  .bm-lbl { font-size: 10px; color: rgba(255,255,255,0.35); }
+  .bm-val { font-size: 12px; color: var(--gold-pale); font-weight: 500; }
+  /* INPUT JOB preview */
+  .ij-row { display: grid; grid-template-columns: 1.5fr 1fr 1fr 0.9fr; gap: 6px; font-size: 11px; }
+  .ij-h { color: var(--muted); font-size: 9px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+  .ij-d { color: var(--charcoal); padding: 7px 0; border-bottom: 1px solid rgba(226,217,204,0.35); }
+  /* PAIN SECTION */
+  .pain-section { background: var(--ink); padding: 100px 48px; }
+  .pain-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; }
+  .ptag { font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: #E07070; margin-bottom: 18px; display: block; }
+  .stag { font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 18px; display: block; }
+  .pain-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(28px, 3vw, 40px); font-weight: 300; color: var(--warm-white); line-height: 1.2; margin-bottom: 8px; }
+  .pain-title em { font-style: italic; color: #E07070; }
+  .sol-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(28px, 3vw, 40px); font-weight: 300; color: var(--warm-white); line-height: 1.2; margin-bottom: 8px; }
+  .sol-title em { font-style: italic; color: var(--gold); }
+  ul.pain-list, ul.sol-list { list-style: none; margin-top: 24px; }
+  ul.pain-list li, ul.sol-list li { display: flex; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.06); font-size: 14px; line-height: 1.6; color: rgba(255,255,255,0.5); }
+  ul.pain-list li::before { content: '✕'; color: #C04040; font-size: 11px; flex-shrink: 0; margin-top: 2px; }
+  ul.sol-list li::before { content: '✓'; color: var(--gold); font-size: 11px; font-weight: 700; flex-shrink: 0; margin-top: 2px; }
+  /* TESTI */
+  .testi-section { padding: 100px 48px; max-width: 1200px; margin: 0 auto; }
+  .testi-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+  .tc-card { background: var(--warm-white); border: 1px solid var(--border); border-radius: 12px; padding: 26px; position: relative; }
+  .tc-stars { position: absolute; top: 26px; right: 26px; color: var(--gold); font-size: 11px; letter-spacing: 2px; }
+  .tc-quote { font-family: 'Cormorant Garamond', serif; font-size: 44px; color: var(--gold-pale); line-height: 1; margin-bottom: 10px; font-weight: 300; }
+  .tc-text { font-size: 13px; color: var(--charcoal); line-height: 1.8; margin-bottom: 18px; font-style: italic; }
+  .tc-author { display: flex; align-items: center; gap: 10px; }
+  .tc-avatar { width: 34px; height: 34px; border-radius: 50%; background: var(--gold-pale); display: flex; align-items: center; justify-content: center; font-family: 'Cormorant Garamond', serif; font-size: 15px; font-weight: 600; color: var(--gold); }
+  .tc-name { font-size: 12px; font-weight: 600; color: var(--ink); }
+  .tc-role { font-size: 11px; color: var(--muted); }
+  /* CTA */
+  .cta-section { padding: 100px 48px; background: var(--ink); }
+  .cta-inner { max-width: 600px; margin: 0 auto; text-align: center; }
+  .cta-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(34px, 5vw, 54px); font-weight: 300; color: var(--warm-white); line-height: 1.15; margin-bottom: 14px; }
+  .cta-title em { font-style: italic; color: var(--gold); }
+  .cta-sub { font-size: 14px; color: rgba(255,255,255,0.3); line-height: 1.8; margin-bottom: 44px; }
+  .cta-price-old { font-size: 13px; color: rgba(255,255,255,0.2); text-decoration: line-through; margin-bottom: 4px; }
+  .cta-price-main { font-family: 'Cormorant Garamond', serif; font-size: 52px; font-weight: 600; color: var(--warm-white); margin-bottom: 28px; line-height: 1; }
+  .cta-price-main span { font-size: 26px; color: var(--gold); }
+  .btn-cta { display: inline-flex; align-items: center; justify-content: center; background: var(--gold); color: var(--ink); font-size: 15px; font-weight: 600; padding: 17px 44px; border-radius: 3px; text-decoration: none; letter-spacing: 0.04em; transition: all 0.3s; font-family: 'Outfit', sans-serif; width: 100%; max-width: 360px; }
+  .btn-cta:hover { background: var(--gold-pale); transform: translateY(-2px); box-shadow: 0 10px 28px rgba(184,146,58,0.25); }
+  .cta-notes { margin-top: 18px; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+  .cta-note { font-size: 11px; color: rgba(255,255,255,0.2); }
+  footer { background: #070504; padding: 22px 48px; text-align: center; }
+  footer p { font-size: 11px; color: rgba(255,255,255,0.12); letter-spacing: 0.04em; }
+  @keyframes fadeUp { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
+  .hero > * { animation: fadeUp 0.7s ease both; }
+  .hero > *:nth-child(1) { animation-delay: 0.1s; }
+  .hero > *:nth-child(2) { animation-delay: 0.3s; }
+  @media (max-width: 900px) {
+    nav { padding: 16px 24px; }
+    .hero { grid-template-columns: 1fr; padding: 120px 24px 60px; gap: 48px; }
+    .sheets-grid, .testi-grid, .pain-inner { grid-template-columns: 1fr; }
+    .sheets-section, .testi-section, .pain-section, .cta-section { padding: 70px 24px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">Wedding <span>Finance</span> Kit</div>
+  <a href="https://ivanvan.myr.id/catalog/wedding-finance-kit" class="nav-cta" target="_blank">Beli Sekarang →</a>
+</nav>
+
+<!-- HERO -->
+<div style="background:var(--paper);">
+<div class="hero">
+  <div>
+    <div class="eyebrow">
+      <div class="eyebrow-line"></div>
+      <span class="eyebrow-text">Template Pembukuan Fotografer Wedding</span>
+    </div>
+    <h1 class="hero-title">Kelola Keuangan<br>Vendor-mu<br><em>Otomatis & Rapi</em></h1>
+    <p class="hero-desc">Template spreadsheet 5 sheet terintegrasi — dari input job, tracker DP, rekap bulanan, hingga dashboard profit. Tinggal isi, semua terhitung otomatis.</p>
+    <a href="https://ivanvan.myr.id/catalog/wedding-finance-kit" class="btn-primary" target="_blank">Dapatkan Template — Rp149.000 →</a>
+    <div class="price-row">
+      <span class="price-now">Rp149.000</span>
+      <span class="price-was">Rp299.000</span>
+      <span class="price-badge">HEMAT 50%</span>
+    </div>
+  </div>
+
+  <div style="position:relative;">
+    <div class="floating-tag">🏠 Dashboard Preview</div>
+    <div class="dash-card">
+      <div class="dash-header">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="dash-title-text">DASHBOARD | Wedding Photography Bookkeeping | 2026</span>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-box"><div class="stat-lbl">Total Job Masuk</div><div class="stat-val">15 <span style="font-size:13px;color:var(--muted)">job</span></div></div>
+        <div class="stat-box"><div class="stat-lbl">Total Pendapatan</div><div class="stat-val gold">Rp17,8jt</div></div>
+        <div class="stat-box"><div class="stat-lbl">Total Pengeluaran</div><div class="stat-val" style="color:var(--muted);font-size:18px">Rp3,0jt</div></div>
+        <div class="stat-box"><div class="stat-lbl">Profit Bersih</div><div class="stat-val sage">Rp14,8jt</div></div>
+      </div>
+      <div class="tbl-head">
+        <span class="th">Bulan</span><span class="th">Job</span><span class="th">Pendapatan</span><span class="th">Status</span>
+      </div>
+      <div class="tbl-row"><span class="tc">Mei 2026</span><span class="tc">5</span><span class="tc profit">Rp9,1jt</span><span class="tc"><span class="pill pill-dp">Ada Pending</span></span></div>
+      <div class="tbl-row"><span class="tc">Juni 2026</span><span class="tc">7</span><span class="tc profit">Rp7,3jt</span><span class="tc"><span class="pill pill-dp">Ada Pending</span></span></div>
+      <div class="tbl-row"><span class="tc">Oktober 2026</span><span class="tc">1</span><span class="tc pending">Rp700rb</span><span class="tc"><span class="pill pill-dp">Ada Pending</span></span></div>
+      <div class="tbl-row"><span class="tc">Desember 2026</span><span class="tc">1</span><span class="tc pending">Rp700rb</span><span class="tc"><span class="pill pill-dp">Ada Pending</span></span></div>
+      <div class="dash-footer">
+        <span class="df-label">🏆 Bulan Terbaik: Juni</span>
+        <span class="df-val">Rp7.300.000</span>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- SHEETS -->
+<section class="sheets-section">
+  <div class="sec-header">
+    <div class="sec-eyebrow"><span>Isi Template</span></div>
+    <h2 class="sec-title">5 Sheet <em>Terintegrasi</em><br>Semua Otomatis</h2>
+    <p class="sec-sub">Cukup isi Sheet Input Job, semua sheet lainnya terisi otomatis. Tidak perlu rumus manual.</p>
+  </div>
+
+  <div class="sheets-grid">
+    <!-- Sheet 1 -->
+    <div class="sheet-card">
+      <div class="sc-header">
+        <div class="sc-icon" style="background:#EDF4EC;">📋</div>
+        <div><div class="sc-name">Sheet 1 — Input Job</div><div class="sc-sub">Pusat data semua job wedding kamu</div></div>
+      </div>
+      <div class="sc-body">
+        <div class="ij-row ij-h"><span>Nama Klien</span><span>Paket</span><span>Harga Total</span><span>Status</span></div>
+        <div class="ij-row ij-d"><span>Klien A</span><span>Deluxe</span><span style="color:var(--sage);font-weight:500">Rp6.700.000</span><span><span class="pill pill-lunas">✅ Lunas</span></span></div>
+        <div class="ij-row ij-d"><span>Klien B</span><span>Basic</span><span>Rp3.800.000</span><span><span class="pill pill-dp">⏳ DP</span></span></div>
+        <div class="ij-row ij-d"><span>Klien C</span><span>Custom</span><span>Rp4.000.000</span><span><span class="pill pill-dp">⏳ DP</span></span></div>
+        <p class="sc-note">✦ Kolom Profit & Status terisi otomatis — tidak perlu hitung manual</p>
+      </div>
+    </div>
+
+    <!-- Sheet 2 -->
+    <div class="sheet-card">
+      <div class="sc-header">
+        <div class="sc-icon" style="background:#FDF3E3;">💰</div>
+        <div><div class="sc-name">Sheet 2 — Tracker DP</div><div class="sc-sub">Pantau DP dan sisa tagihan setiap klien</div></div>
+      </div>
+      <div class="sc-body">
+        <div class="trk-sum">
+          <div class="trk-item"><div class="trk-lbl">Total Job</div><div class="trk-val">15</div></div>
+          <div class="trk-item"><div class="trk-lbl">DP Masuk</div><div class="trk-val gold">Rp11,8jt</div></div>
+          <div class="trk-item"><div class="trk-lbl">Sisa Tagih</div><div class="trk-val red">Rp42,8jt</div></div>
+        </div>
+        <div class="bar"><div class="bar-fill" style="width:22%"></div></div>
+        <div class="bar-labels"><span>Progress pelunasan</span><span style="color:var(--gold);font-weight:500">22% terkumpul</span></div>
+        <p class="sc-note">✦ Ringkasan otomatis dari Sheet Input Job</p>
+      </div>
+    </div>
+
+    <!-- Sheet 3 -->
+    <div class="sheet-card">
+      <div class="sc-header">
+        <div class="sc-icon" style="background:#EAF0F9;">📅</div>
+        <div><div class="sc-name">Sheet 3 — Rekap DP Bulanan</div><div class="sc-sub">DP masuk per bulan + bulan terbanyak</div></div>
+      </div>
+      <div class="sc-body">
+        <div class="chart">
+          <div class="cb-wrap"><div class="cb" style="height:100%;background:var(--gold)"></div><span class="cm">Jan</span></div>
+          <div class="cb-wrap"><div class="cb" style="height:60%;background:var(--gold-muted)"></div><span class="cm">Feb</span></div>
+          <div class="cb-wrap"><div class="cb" style="height:5%;background:var(--border)"></div><span class="cm">Mar</span></div>
+          <div class="cb-wrap"><div class="cb" style="height:30%;background:var(--gold-muted)"></div><span class="cm">Apr</span></div>
+          <div class="cb-wrap"><div class="cb" style="height:5%;background:var(--border)"></div><span class="cm">Mei</span></div>
+          <div class="cb-wrap"><div class="cb" style="height:5%;background:var(--border)"></div><span class="cm">Jun</span></div>
+          <div class="cb-wrap"><div class="cb" style="height:5%;background:var(--border)"></div><span class="cm">Jul</span></div>
+          <div class="cb-wrap"><div class="cb" style="height:5%;background:var(--border)"></div><span class="cm">Agt</span></div>
+          <div class="cb-wrap"><div class="cb" style="height:5%;background:var(--border)"></div><span class="cm">Sep</span></div>
+          <div class="cb-wrap"><div class="cb" style="height:5%;background:var(--border)"></div><span class="cm">Okt</span></div>
+          <div class="cb-wrap"><div class="cb" style="height:5%;background:var(--border)"></div><span class="cm">Nov</span></div>
+          <div class="cb-wrap"><div class="cb" style="height:5%;background:var(--border)"></div><span class="cm">Des</span></div>
+        </div>
+        <div style="background:var(--paper);border-radius:6px;padding:9px 13px;display:flex;justify-content:space-between;font-size:11px;">
+          <span style="color:var(--muted)">🏆 Bulan terbanyak</span>
+          <span style="color:var(--gold);font-weight:600">Januari · Rp6,2jt</span>
+        </div>
+        <p class="sc-note">✦ Grafik & keterangan otomatis tiap bulan</p>
+      </div>
+    </div>
+
+    <!-- Sheet 4 & 5 -->
+    <div class="sheet-card">
+      <div class="sc-header">
+        <div class="sc-icon" style="background:#F3EFF9;">📊</div>
+        <div><div class="sc-name">Sheet 4 & 5 — Rekap + Dashboard</div><div class="sc-sub">Laporan profit bulanan & ringkasan tahunan</div></div>
+      </div>
+      <div class="sc-body">
+        <div class="dp-grid">
+          <div class="dp-item"><div class="dp-lbl">Total Job</div><div class="dp-val">15 job</div></div>
+          <div class="dp-item"><div class="dp-lbl">Total Harga</div><div class="dp-val">Rp60,6jt</div></div>
+          <div class="dp-item"><div class="dp-lbl">Profit Bersih</div><div class="dp-val sage">Rp14,8jt</div></div>
+          <div class="dp-item"><div class="dp-lbl">Rata-rata/Job</div><div class="dp-val gold">Rp986rb</div></div>
+        </div>
+        <div class="best-month">
+          <div><div class="bm-lbl">Bulan terbaik 2026</div><div class="bm-val">Juni — Profit Rp7.300.000</div></div>
+          <span style="font-size:18px">🏆</span>
+        </div>
+        <p class="sc-note">✦ Dashboard terupdate otomatis setiap ada data baru</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PAIN SOLUTION -->
+<section class="pain-section">
+  <div class="pain-inner">
+    <div>
+      <span class="ptag">— Tanpa Sistem Pembukuan</span>
+      <h2 class="pain-title">Kamu bisa rugi<br><em>tanpa sadar</em></h2>
+      <ul class="pain-list">
+        <li>Tidak tahu berapa profit bersih setelah semua biaya dihitung</li>
+        <li>Lupa menagih sisa pelunasan dari klien</li>
+        <li>Tidak bisa tau kapan kita harus buat penawaran menarik saat job lagi turun</li>
+        <li>Tidak tahu bulan mana yang paling menguntungkan</li>
+        <li>Catat keuangan manual di Notes — berantakan dan mudah hilang</li>
+      </ul>
+    </div>
+    <div>
+      <span class="stag">— Dengan Wedding Finance Kit</span>
+      <h2 class="sol-title">Semua terkelola<br><em>otomatis & rapi</em></h2>
+      <ul class="sol-list">
+        <li>Profit bersih terhitung otomatis setiap kali input job baru</li>
+        <li>Tracker DP otomatis — langsung tahu siapa yang belum lunas</li>
+        <li>Format spreadsheet profesional,dan mudah di gunakan </li>
+        <li>Dashboard menampilkan bulan terbaik dan tren tahunan</li>
+        <li>Rekap bulanan otomatis — tidak perlu hitung ulang tiap akhir bulan</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- TESTI -->
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="cta-inner">
+    <div class="sec-eyebrow" style="justify-content:center;margin-bottom:20px;"><span style="color:var(--gold)">Mulai Sekarang</span></div>
+    <h2 class="cta-title">Investasi Sekali,<br><em>Pakai Seumur Hidup</em></h2>
+    <p class="cta-sub">Satu job wedding saja sudah lebih dari cukup untuk balik modal. Mulai kelola keuangan bisnis fotografimu dengan benar hari ini.</p>
+    <div class="cta-price-old">Harga normal Rp299.000</div>
+    <div class="cta-price-main"><span>Rp</span>149.000</div>
+    <a href="https://ivanvan.myr.id/catalog/wedding-finance-kit" class="btn-cta" target="_blank">Beli Sekarang →</a>
+    <div class="cta-notes">
+      <span class="cta-note">🔒 Pembayaran aman</span>
+      <span class="cta-note">⚡ Akses langsung setelah bayar</span>
+      <span class="cta-note">♾️ Akses seumur hidup</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Wedding Finance Kit · Van Creative Lab · Seluruh hak dilindungi</p>
+</footer>
+
+</body>
+</html>
